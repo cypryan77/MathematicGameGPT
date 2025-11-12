@@ -1,0 +1,21 @@
+{
+  "name": "mathematic-gamegpt",
+  "version": "1.0.0",
+  "description": "A mathematical game powered by GPT-like logic",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": ["game", "math", "educational"],
+  "author": "",
+  "license": "CC0-1.0",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
